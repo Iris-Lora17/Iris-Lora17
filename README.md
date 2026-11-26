@@ -52,16 +52,17 @@ Actualmente estoy enfocando mi aprendizaje en el desarrollo **Java Full Stack**,
     <th>Enlaces</th>
   </tr>
   <tr>
-    <td>
-      <a href="https://github.com/Iris-Lora17/Hackathon-AgendaTelefonica">📞 Agenda Telefónica</a>
-    </td>
+    <td>📞 Agenda Telefónica</td>
     <td>Agenda de contactos desarrollada durante un hackatón.</td>
     <td>Java</td>
+    <td>
+      <a href="https://github.com/Iris-Lora17/Hackathon-AgendaTelefonica">💻 Ver repositorio</a>
+    </td>
   </tr>
-   <tr>
+  <tr>
     <td>🌌 Portfolio</td>
     <td>Mi portafolio personal como desarrolladora Java Full Stack.</td>
-    <td>HTML, CSS, JavaScript</td>
+     <td>HTML, CSS, JavaScript, Bootstrap</td>
     <td>
       <a href="https://github.com/Iris-Lora17/IrisCarinaLora-portafolio">💻 Ver repositorio</a>
       <br>
@@ -69,20 +70,23 @@ Actualmente estoy enfocando mi aprendizaje en el desarrollo **Java Full Stack**,
     </td>
   </tr>
   <tr>
-    <td>
-      <a href="https://github.com/DanielMirandaAyalaDev/BipBipPapel">🦜 Bip Bip Papel</a>
-    </td>
+    <td>🦜 Bip Bip Papel</td>
     <td>Proyecto web colaborativo para una papelería.</td>
     <td>HTML, CSS, JavaScript, Bootstrap</td>
+    <td>
+      <a href="https://github.com/DanielMirandaAyalaDev/BipBipPapel">💻 Ver repositorio</a>
+    </td>
   </tr>
   <tr>
-    <td>
-      <a href="https://github.com/Misael100496/Hackashoes">👟 HackaShoes</a>
-    </td>
+    <td>👟 HackaShoes</td>
     <td>Landing page colaborativa de una tienda de calzado deportivo.</td>
     <td>HTML, CSS, JavaScript, Bootstrap</td>
+    <td>
+      <a href="https://github.com/Misael100496/Hackashoes">💻 Ver repositorio</a>
+    </td>
   </tr>
 </table>
+
 
 
 ## 🌱 Mi objetivo
