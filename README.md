@@ -41,14 +41,45 @@ Actualmente estoy enfocando mi aprendizaje en el desarrollo **Java Full Stack**,
 ![VS Code](https://img.shields.io/badge/VS%20Code-211632?style=for-the-badge&logo=visualstudiocode&logoColor=C5A8F0)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ%20IDEA-211632?style=for-the-badge&logo=intellijidea&logoColor=C5A8F0)
 
+
 ## 🚀 Proyectos destacados
 
-| Proyecto | Descripción |
-|---|---|
-| 📞 Agenda Telefónica | Proyecto desarrollado en Java. |
-| 👟 HackaShoes | Landing page de una tienda de calzado deportivo. |
-| 🦜 Bip Bip Papel | Proyecto web de una papelería. |
-| 🌌 Portfolio | Mi portafolio personal como desarrolladora. |
+<table>
+  <tr>
+    <th>Proyecto</th>
+    <th>Descripción</th>
+    <th>Tecnologías</th>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/Iris-Lora17/Hackathon-AgendaTelefonica">📞 Agenda Telefónica</a>
+    </td>
+    <td>Agenda de contactos desarrollada durante un hackatón.</td>
+    <td>Java</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/Iris-Lora17/IrisCarinaLora-portafolio">🌌 Portfolio</a>
+    </td>
+    <td>Mi portafolio personal como desarrolladora.</td>
+    <td>HTML, CSS, JavaScript</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/DanielMirandaAyalaDev/BipBipPapel">🦜 Bip Bip Papel</a>
+    </td>
+    <td>Proyecto web colaborativo para una papelería.</td>
+    <td>HTML, CSS, JavaScript, Bootstrap</td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/Misael100496/Hackashoes">👟 HackaShoes</a>
+    </td>
+    <td>Landing page colaborativa de una tienda de calzado deportivo.</td>
+    <td>HTML, CSS, JavaScript, Bootstrap</td>
+  </tr>
+</table>
+
 
 ## 🌱 Mi objetivo
 
