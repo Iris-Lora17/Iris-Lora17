@@ -49,6 +49,7 @@ Actualmente estoy enfocando mi aprendizaje en el desarrollo **Java Full Stack**,
     <th>Proyecto</th>
     <th>Descripción</th>
     <th>Tecnologías</th>
+    <th>Enlaces</th>
   </tr>
   <tr>
     <td>
@@ -57,12 +58,15 @@ Actualmente estoy enfocando mi aprendizaje en el desarrollo **Java Full Stack**,
     <td>Agenda de contactos desarrollada durante un hackatón.</td>
     <td>Java</td>
   </tr>
-  <tr>
-    <td>
-      <a href="https://github.com/Iris-Lora17/IrisCarinaLora-portafolio">🌌 Portfolio</a>
-    </td>
-    <td>Mi portafolio personal como desarrolladora.</td>
+   <tr>
+    <td>🌌 Portfolio</td>
+    <td>Mi portafolio personal como desarrolladora Java Full Stack.</td>
     <td>HTML, CSS, JavaScript</td>
+    <td>
+      <a href="https://github.com/Iris-Lora17/IrisCarinaLora-portafolio">💻 Ver repositorio</a>
+      <br>
+      <a href="https://iris-lora17.github.io/IrisCarinaLora-portafolio/">🌐 Ver portafolio</a>
+    </td>
   </tr>
   <tr>
     <td>
